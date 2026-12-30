@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "17gzdzl1csv827hfy81c01nbb21vslgkzfnvd6j56jkfbf8ms7mh";
-    aarch64-linux = "18njib25n2hrrgfzxvkblilv99k7bmk1dld69sg3b6q89pq9y24y";
-    x86_64-darwin = "1gdjh7f9vr57nz9w4aspw77s68w95p9358nhwb3kvq6fn7a2cgz0";
-    aarch64-darwin = "147lh0irzd812dlrx6pdn8wgj31m6kk0viaq9793f8r71c3cdl7y";
+    x86_64-linux = "09cf3g88wp1pj63vkbzsqbrvlzhp5krzb4vg9ahn7rdmjxrgbhmr";
+    aarch64-linux = "0jgsnqbmykhvsy5npzgxyyj4l6sksfd91y66gpasbv2h0wzbbpkl";
+    x86_64-darwin = "1hx9l8jvxkq41dgqc203wyqs4h2x88k8xaprx13sxk4d68fy9g75";
+    aarch64-darwin = "1wkvabdpw4d8mfnnpp3dj8ssymq6bjsz53j71c6fmrqbhb4ji5wq";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.1/mailtrap-local_0.5.1_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/mailtrap/mailtrap-local/releases/download/v0.5.2/mailtrap-local_0.5.2_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "mailtrap-local";
-  version = "0.5.1";
+  version = "0.5.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
